@@ -1,0 +1,96 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.2_1 2021.05, May 15 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/dani/risc-v/core
+T_opt
+!s110 1796712445
+V:=@1I>h:LGLd4J8XANRfI2
+04 7 4 work core_tb fast 0
+=1-000ae431a4f1-6b17a7fc-6fc32-1353
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work build/core/work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.2_1;73
+vcore
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 DXx4 work 8 ctrl_pkg 0 22 YS8[;nbDBTlh4jM1nXjd]1
+Z4 !s110 1796712439
+!i10b 1
+!s100 lHA8P5o^h3^MHhc<BTE^E3
+I?A:T75BY^=h583@Rg0Rjc1
+S1
+R0
+w1796712418
+8rtl/core.sv
+Frtl/core.sv
+!i122 0
+L0 1 89
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.2_1;73
+r1
+!s85 0
+31
+Z7 !s108 1796712439.000000
+Z8 !s107 tb/core_tb.sv|rtl/core.sv|rtl/ctrl_pkg.sv|
+Z9 !s90 -work|build/core/work|-f|filelists/rtl.f|
+!i113 0
+Z10 o-work build/core/work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vcore_tb
+R2
+R3
+R4
+!i10b 1
+!s100 77i0R[[DG1_]Mda^cEgTS0
+INcaVml5VYL[dznM[Q_bCY0
+S1
+R0
+w1796712433
+8tb/core_tb.sv
+Ftb/core_tb.sv
+!i122 0
+L0 2 112
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
+Xctrl_pkg
+R2
+R4
+!i10b 1
+!s100 N>cS<i<m?AQM245Oji@zN0
+IYS8[;nbDBTlh4jM1nXjd]1
+S1
+R0
+w1796711840
+8rtl/ctrl_pkg.sv
+Frtl/ctrl_pkg.sv
+!i122 0
+L0 1 0
+VYS8[;nbDBTlh4jM1nXjd]1
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R1
